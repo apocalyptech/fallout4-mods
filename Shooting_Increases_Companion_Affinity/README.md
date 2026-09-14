@@ -9,6 +9,11 @@ opportunity to engage with all of the companion dialog along the way.
 Companions who require quests to advance their affinity will, of course,
 still require completion of those quests.
 
+This mod, as packaged, only affects the fourteen "base-game" affinity-capable
+companions (including Old Longfellow and Porter Gage).  To add support for any
+other mod-added affinity-capable companions, see below for details about the
+xEdit script used to generate the mod!
+
 This mod should be installable mid-playthrough; I only started development
 of it while mid-playthrough myself, and did not encounter any problems
 while levelling up companions this way.
@@ -87,6 +92,9 @@ of the mod, to carry forward those changes.  We also make a change to
 the "Follower & Companion System Control Quest" `[QUST:000289E4]`, so
 any mod which changes that would require re-generating this mod as
 well.
+
+Likewise, any mod adding new affinity-capable NPCs would need to regenerate the
+mod.
 
 An [xEdit/FO4Edit](https://www.nexusmods.com/fallout4/mods/2737) script
 is provided which does the mod generation; see below for the details
