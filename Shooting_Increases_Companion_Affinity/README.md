@@ -21,8 +21,10 @@ while levelling up companions this way.
 Note that gunfire will only be registered in certain "safe" areas in
 the game, which will *mostly* mean inside Settlements.  There are some
 slightly weird exceptions -- firing while inside Diamond City will
-trigger the event just fine, for instance, but not if you're inside
-the Valentine Detective Agency or Publick Occurrences.
+trigger the event just fine, for instance, but not if you're inside the
+Valentine Detective Agency or Publick Occurrences.  Fizztop Grille (either
+inside or out) does NOT seem to be considered "safe" enough, so it won't
+trigger in there.
 
 The weapon-discharge event is set to have an "immediate" cooldown, but
 there's an unavoidable 10-second delay or so before the game will
