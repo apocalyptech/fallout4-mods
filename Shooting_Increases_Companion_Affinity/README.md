@@ -198,8 +198,7 @@ Changelog
 
 **v1.0.1** - *November 27, 2026*
  - Fixed a bug which was preventing the fomod installer script from working
-   properly in Vortex.  (No actual changes to the mod; the version in your
-   mod manager will still read `v1.0.0`.)
+   properly in Vortex.
 
 **v1.0.0** - *September 13, 2026*
  - Initial version
